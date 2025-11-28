@@ -1,0 +1,45 @@
+Create a reusable component for kanban view with following info:
+
+- It should be flexible to accept numbers of column, column name, and list of tasks with title and description.
+
+- use Tailwind for Styling
+
+I am getting the dependency issue verify and fix it
+
+error: "It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration."
+
+I have installed "@tailwindcss/postcss"
+
+
+
+Error: Loading PostCSS Plugin failed: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+
+There is an issue with background color of the page verify and fix the real cause
+
+The issue still exist I have attached picture for the reference
+
+@react-test/src/components/KanbanBoard.jsx 
+
+
+
+Implement a new feature in existing KanbanBoard component
+
+-  Enable dragging cards between columns. 
+
+@react-test/src/components/KanbanBoard.jsx 
+
+ 
+
+Add the following feature to KanbanBoard component
+
+
+- Add a new task input field. 
+
+- Persist board state in localStorage.
+
+@react-test/src/components/KanbanBoard.jsx 
+
+
+
+We only need add new option for TODO
+
